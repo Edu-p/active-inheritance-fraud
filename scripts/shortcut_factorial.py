@@ -248,6 +248,7 @@ def main():
 
             for arm in arms:
                 group = f"shortcut-{arm}-{scenario}"
+                cfg.run_group = group  # ponytail: senão save_run caía em sandbox
                 if already_done(group, scenario, seed, arm):
                     print(f"SKIP {scenario} s{seed} {arm}", flush=True)
                     continue
